@@ -1,0 +1,21 @@
+project:
+  name: tripflow_nyc_taxi_analytics
+
+data:
+  taxi_type: yellow
+  years:
+    - 2024
+  months:
+    - 1
+    - 2
+    - 3
+
+paths:
+  raw_data: data/raw
+  bronze_data: data/bronze
+  silver_data: data/silver
+  gold_data: data/gold
+  warehouse: warehouse/tripflow.duckdb
+
+source:
+  base_url: "https://d37ci6vzurychx.cloudfront.net/trip-data"
